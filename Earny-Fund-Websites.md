@@ -4,4 +4,4 @@ https://fundrazr.com/EarnyFunding
 
 https://donorbox.org/save-a-life-urgent-support
 
-[Emance Desperate Need Fund](https://fundraise.teamlinkt.com/Desperateneedfund), ESZ Support group.
+[Emance Desperate Need Fund](https://fundraise.teamlinkt.com/Desperateneedfund).
